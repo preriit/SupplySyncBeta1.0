@@ -1,0 +1,1 @@
+{% spaceless %}<br><br>{% for widget in widget.subwidgets %}<div class="form-row field-is_active"><div><label for="{{widget.name}}">{{widget.attrs.name}}:</label> {% include widget.template_name %}</div></div>{% endfor %}{% endspaceless %}
